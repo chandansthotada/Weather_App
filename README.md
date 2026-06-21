@@ -20,4 +20,4 @@ A simple weather application built using HTML, CSS, and JavaScript.
 3. Start using the app
 
 ## Author
-Chandan
+Chandan T S
